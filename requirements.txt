@@ -1,0 +1,33 @@
+# Core
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.3
+
+# Visualization
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# Machine Learning
+scikit-learn==1.7.0
+xgboost==3.0.2
+lightgbm==4.6.0
+
+# Time Series / Statistics
+statsmodels==0.14.4
+
+# Deep Learning
+torch==2.7.0
+
+# Hyperparameter Optimization
+optuna==4.3.0
+
+# Explainability
+shap==0.48.0
+lime==0.2.0.1
+
+# Web UI
+streamlit==1.45.1
+
+# Utilities
+kagglehub==0.3.12
+ipython
