@@ -1,0 +1,14 @@
+services:
+  temperature-app:
+    build: .
+    container_name: temperature_forecasting_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./temperature_forecasting_results:/app/temperature_forecasting_results
+    environment:
+      - STREAMLIT_SERVER_FILE_WATCHER_TYPE=none
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - STREAMLIT_SERVER_PORT=8501

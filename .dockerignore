@@ -1,0 +1,9 @@
+.venv
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.streamlit
+.ipynb_checkpoints
+temperature_forecasting.log
